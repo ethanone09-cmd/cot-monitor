@@ -1,0 +1,49 @@
+scan_interval_seconds: 300
+
+kline_limits:
+  h1: 200
+  m5: 800
+
+zigzag:
+  left: 2
+  right: 2
+
+cot_failed_bars: 3
+m5_cot_max_age_bars: 50
+
+api:
+  base_url: "https://api.itick.org/forex/kline"
+
+products:
+  forex:
+    region: GB
+    symbols:
+      - XAUUSD
+      - XAGUSD
+      - WTIUSD
+      - USDJPY
+      - USDCHF
+      - USDCAD
+      - NZDUSD
+      - GBPUSD
+      - GBPJPY
+      - EURUSD
+      - EURJPY
+      - EURAUD
+      - AUDUSD
+      - AUDJPY
+
+  index:
+    region: GB
+    symbols:
+      - USTECHc
+      - US500c
+      - US30c
+      - HK50c
+      - GER40c
+
+  crypto:
+    region: GB
+    symbols:
+      - ETHUSDT
+      - BTCUSDT
